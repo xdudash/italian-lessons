@@ -1,0 +1,42 @@
+{
+  "language": "it",
+  "onLanguage": "на итальянском",
+  "translations": [
+    "ru",
+    "en",
+    "ar",
+    "bn",
+    "es"
+  ],
+  "specialLetters": "à, è, é, ì, ò, ù",
+  "foreignLetters": "[ñãõçâêîôûëïüöäåßąęłśżźćńšžčřěğşıİœæ]",
+  "foreignWords": [
+    "aussi",
+    "avec",
+    "bonjour",
+    "bonsoir",
+    "gracias",
+    "hola",
+    "merci",
+    "mucho",
+    "muy",
+    "nous",
+    "obrigado",
+    "oui",
+    "pourquoi",
+    "señor",
+    "también",
+    "très",
+    "usted",
+    "ustedes",
+    "vous"
+  ],
+  "script": "latin",
+  "spell": {
+    "target": "it",
+    "ui": {
+      "ru": "ru",
+      "en": "en-gb"
+    }
+  }
+}
